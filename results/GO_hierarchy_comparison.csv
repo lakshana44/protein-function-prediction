@@ -1,0 +1,3 @@
+Model,Evaluated_edges,Child_positive_predictions,Violations,Relationship_violation_rate,Proteins_with_violations,Protein_violation_rate
+ESM-2 sequence-only MLP,176,4199,34,0.008097165991902834,32,0.0227111426543648
+ESM-2 + GO graph GCN,176,3956,1,0.0002527805864509606,1,0.0007097232079489

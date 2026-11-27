@@ -1,0 +1,3 @@
+Model,Trainable_parameters
+ESM-2 sequence-only MLP,862238
+ESM-2 + GO graph GCN,778334

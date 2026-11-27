@@ -1,0 +1,9 @@
+Measure,Value
+Proteins retained after MF filtering,14104.0
+Unique UniProt accessions,14104.0
+Unique directly annotated MF terms,4492.0
+Mean sequence length (aa),440.53
+Median sequence length (aa),403.0
+Maximum sequence length (aa),1022.0
+Mean direct MF annotations per protein,3.35
+Median direct MF annotations per protein,2.0

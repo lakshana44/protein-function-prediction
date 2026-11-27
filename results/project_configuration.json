@@ -1,0 +1,23 @@
+{
+  "project_title": "Enhanced Multimodal Deep Learning for Protein Function Prediction",
+  "organism": "Homo sapiens",
+  "annotation_aspect": "Molecular Function",
+  "protein_source": "UniProtKB reviewed",
+  "sequence_encoder": "facebook/esm2_t33_650M_UR50D",
+  "sequence_embedding_dimension": 1280,
+  "sequence_identity_clustering_threshold": 0.3,
+  "cluster_coverage_threshold": 0.8,
+  "label_minimum_training_support": 20,
+  "num_proteins_after_processing": 14104,
+  "split_manifest_rows": 14104,
+  "split_manifest_file": "cluster_based_dataset_splits.csv",
+  "target_propagation": "selected GO ancestors inherited from every direct MF annotation",
+  "train_proteins": 11323,
+  "validation_proteins": 1372,
+  "test_proteins": 1409,
+  "num_selected_GO_labels": 286,
+  "num_GO_graph_nodes_including_ancestors": 479,
+  "sequence_model_threshold": 0.32500000000000007,
+  "multimodal_model_threshold": 0.25000000000000006,
+  "random_seed": 42
+}
